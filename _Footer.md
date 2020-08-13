@@ -1,0 +1,1 @@
+[首页](https://github.com/zhongyang219/MusicPlayer2/wiki/Home) - [更新日志](https://github.com/zhongyang219/MusicPlayer2/blob/master/Documents/update_log.md) - [Update Log](https://github.com/zhongyang219/MusicPlayer2/blob/master/Documents/update_log_en-us.md)
