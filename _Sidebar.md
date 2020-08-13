@@ -35,9 +35,9 @@
 * [MIDI播放功能](midi播放功能)
 * [播放 osu 游戏安装目录中的歌曲](播放-osu-游戏安装目录中的歌曲)
 
-#### [更新日志](https://github.com/zhongyang219/MusicPlayer2/blob/master/Documents/update_log_en-us.md)
+#### [更新日志](https://github.com/zhongyang219/MusicPlayer2/blob/master/Documents/update_log.md)
 
-#### [Update Log](https://github.com/zhongyang219/MusicPlayer2/blob/master/Documents/update_log.md)
+#### [Update Log](https://github.com/zhongyang219/MusicPlayer2/blob/master/Documents/update_log_en-us.md)
 
 #### [已知问题](已知问题)
 
