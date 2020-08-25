@@ -1,5 +1,3 @@
-#### Windows10搜索框显示播放信息
-
 MusicPlayer2 支持在 Windows10搜索框中显示歌曲名、歌词、专辑封面、频谱分析等信息。
 
 <img src="https://github.com/zhongyang219/MusicPlayer2/blob/master/Screenshots/Cortana_lyric.png" style="zoom:80%;" />
