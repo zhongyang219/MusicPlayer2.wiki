@@ -12,4 +12,4 @@
 
   <img src="./images/image136.jpg" style="zoom:80%;" />
 
-  This problem is caused by the addition of System Media Transport Controls in version 2.74. Please [click here](./attachment/Missing dlls for MusicPlayer2.zip) to download the missing dll files, and copy the corresponding version of the dll according to the Windows version to the directory where the main program of MusicPlayer2 is located.
+  This problem is caused by the addition of System Media Transport Controls in version 2.74. Please [click here](https://github.com/zhongyang219/MusicPlayer2/files/8060239/Missing.dlls.for.MusicPlayer2.zip) to download the missing dll files, and copy the corresponding version of the dll according to the Windows version to the directory where the main program of MusicPlayer2 is located.
