@@ -39,10 +39,8 @@
 * [程序文件说明](程序文件说明)
 * [支持的音频格式](支持的音频格式)
 
-#### [更新日志](https://github.com/zhongyang219/MusicPlayer2/blob/master/Documents/update_log.md)
+#### [更新日志](https://github.com/zhongyang219/MusicPlayer2/blob/master/Documents/update_log.md) - [Update Log](https://github.com/zhongyang219/MusicPlayer2/blob/master/Documents/update_log_en-us.md)
 
-#### [Update Log](https://github.com/zhongyang219/MusicPlayer2/blob/master/Documents/update_log_en-us.md)
-
-#### [已知问题](已知问题)
+#### [常见问题](常见问题) - [FAQ](FAQ)
 
 #### [用户评价](用户评价)
