@@ -2,9 +2,9 @@
 
 ## FAQ
 
-* It prompts that `MSVC*.dll` is missing at startup.
+* It prompts that `MSVC*.dll`, VCRUNTIME*.dll, or other similar dll files  is missing at startup.
 
-  MusicPlayer2 relies on the Microsoft Visual C++ runtime environment. If the program prompts "Cannot find MSVC*.dll" when the program starts, please click the link below to download and install the Microsoft Visual C++ runtime environment.
+  MusicPlayer2 relies on the Microsoft Visual C++ runtime environment. If the program prompts "Cannot find MSVC*.dll" or other similar dll files when the program starts, please click the link below to download and install the Microsoft Visual C++ runtime environment.
 
   [Latest supported Visual C++ Redistributable downloads | Microsoft Docs](https://docs.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist?view=msvc-170)
 
