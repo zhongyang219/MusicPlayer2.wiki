@@ -1,6 +1,6 @@
 **Welcome to the MusicPlayer2 wiki!**
 
-MusicPlayer2是一款功能强大的本地音乐播放，旨在为Windows用户提供最佳的本地音乐播放体验。
+MusicPlayer2是一款功能强大的本地音乐播放器，旨在为Windows用户提供最佳的本地音乐播放体验。
 
 <img src="./images/main_window_animated2.gif" style="zoom:80%;" />
 
